@@ -11,6 +11,11 @@
 #      presenters: (optional) Comma separated list of presenters.
 #
 # Order events by date descending
+- eventId: 20261217-bejug
+  eventName: "End of Year Drinks at Bier Central 🍻"
+  eventUrl: https://www.meetup.com/belgian-java-user-group/events/317793206/
+  location: Bier Central, Antwerpen
+  date: 2026-12-17
 - eventId: 20261118-bejug
   eventName: "Deterministic Java refactoring at scale + Snake in 10 lines"
   eventUrl: https://www.meetup.com/belgian-java-user-group/events/317149858/
